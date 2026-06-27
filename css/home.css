@@ -1,0 +1,42 @@
+.plant-card {
+  overflow: hidden;
+  transition: 0.2s;
+  padding: 12px;
+}
+
+.plant-card:hover {
+  transform: translateY(-3px);
+}
+
+.plant-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  margin-bottom: 16px;
+}
+
+.plant-card .card-body {
+  padding: 0.5rem 0.25rem 0.25rem;
+}
+
+.progress {
+  height: 8px;
+  border-radius: 20px;
+}
+
+.add-button {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 64px;
+  border: none;
+  border-radius: 50%;
+  background: #198754;
+  color: white;
+  font-size: 1.5rem;
+  box-shadow: 0 10px 24px rgba(25, 135, 84, 0.35);
+}

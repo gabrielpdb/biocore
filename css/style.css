@@ -1,0 +1,204 @@
+body {
+  background: #eef3ef;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  min-height: 100vh;
+}
+
+.app-container {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #fff;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.page-content {
+  padding: 24px 18px 90px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  margin-top: 10px;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+/* ---------- Resumo ---------- */
+
+.summary-card {
+  background: linear-gradient(135deg, #198754, #2ca86d);
+  border-radius: 22px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(25, 135, 84, 0.25);
+}
+
+.summary-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.summary-box {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+}
+
+.summary-box i {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.summary-box strong {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.summary-box span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.85rem;
+  opacity: 0.95;
+}
+
+/* ---------- Cards ---------- */
+
+.plant-card {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  padding: 14px;
+
+  margin-bottom: 18px;
+
+  border-radius: 18px;
+
+  background: white;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+  transition: 0.2s;
+
+  color: #212529;
+}
+
+.plant-card:hover {
+  transform: translateY(-3px);
+}
+
+.plant-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.plant-info {
+  flex: 1;
+}
+
+.plant-info h5 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.plant-info p {
+  margin-bottom: 6px;
+  color: #6c757d;
+  font-size: 0.92rem;
+}
+
+.badge {
+  margin-top: 4px;
+  padding: 0.55rem 0.75rem;
+  border-radius: 50rem;
+}
+
+/* ---------- Botão ---------- */
+
+.add-button {
+  position: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  left: 50%;
+  bottom: 24px;
+
+  transform: translateX(-50%);
+
+  width: 64px;
+  height: 64px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #198754;
+
+  color: white;
+
+  font-size: 1.5rem;
+
+  box-shadow: 0 12px 28px rgba(25, 135, 84, 0.35);
+
+  transition: 0.2s;
+}
+
+.add-button:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+
+.photo-placeholder {
+  width: 140px;
+  height: 140px;
+
+  margin: auto;
+
+  border: 2px dashed #ced4da;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  color: #adb5bd;
+
+  background: #f8f9fa;
+}

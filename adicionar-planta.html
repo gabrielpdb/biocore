@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Adicionar Planta</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <main class="page-content">
+        <a href="index.html" class="btn btn-light rounded-pill mb-4">
+          <i class="bi bi-arrow-left"></i>
+
+          Voltar
+        </a>
+
+        <h2 class="fw-bold">Nova Planta</h2>
+
+        <p class="text-muted mb-4">
+          Cadastre uma nova planta para monitoramento e irrigação automática.
+        </p>
+
+        <div class="card shadow-sm rounded-4">
+          <div class="card-body">
+            <div class="text-center mb-4">
+              <div class="photo-placeholder">
+                <i class="bi bi-image fs-1"></i>
+              </div>
+
+              <button class="btn btn-outline-success rounded-pill mt-3">
+                <i class="bi bi-camera"></i>
+
+                Adicionar Foto
+              </button>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label"> Nome da Planta </label>
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Ex.: Rosa Vermelha"
+              />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label"> Espécie </label>
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Ex.: Rosa híbrida"
+              />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label"> Localização </label>
+
+              <select class="form-select">
+                <option>Jardim Frontal</option>
+
+                <option>Jardim dos Fundos</option>
+
+                <option>Varanda</option>
+
+                <option>Sala</option>
+
+                <option>Cozinha</option>
+              </select>
+            </div>
+
+            <div class="mb-4">
+              <label class="form-label"> Dispositivo de Irrigação </label>
+
+              <select class="form-select">
+                <option>Dispositivo 01</option>
+                <option>Dispositivo 02</option>
+                <option>Dispositivo 03</option>
+                <option>Dispositivo 04</option>
+                <option>Dispositivo 05</option>
+              </select>
+            </div>
+
+            <button class="btn btn-success w-100 btn-lg rounded-pill">
+              <i class="bi bi-floppy"></i>
+
+              Salvar Planta
+            </button>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

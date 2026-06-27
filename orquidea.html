@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Smart Garden</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="css/planta.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+      <main class="page-content">
+        <a href="index.html" class="btn btn-light rounded-pill mb-3">
+          <i class="bi bi-arrow-left"></i>
+
+          Voltar
+        </a>
+
+        <div class="card shadow-sm rounded-4 overflow-hidden">
+          <img src="img/planta3.jpg" class="plant-image" alt="Rosa Vermelha" />
+
+          <div class="card-body">
+            <h3 class="fw-bold mb-1">Rosa Vermelha</h3>
+
+            <p class="text-muted mb-2">Rosa híbrida</p>
+
+            <span class="badge bg-success mb-4"> Saudável </span>
+
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="info-card">
+                  <i class="bi bi-droplet-fill text-primary"></i>
+
+                  <small>Umidade</small>
+
+                  <h4>53%</h4>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="info-card">
+                  <i class="bi bi-thermometer-half text-danger"></i>
+
+                  <small>Temperatura</small>
+
+                  <h4>24°C</h4>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="info-card">
+                  <i class="bi bi-clock-history text-success"></i>
+
+                  <small>Última irrigação</small>
+
+                  <h6>Hoje 08:15</h6>
+                </div>
+              </div>
+
+              <div class="col-6">
+                <div class="info-card">
+                  <i class="bi bi-robot text-success"></i>
+
+                  <small>Modo automático</small>
+
+                  <h6>Ativo</h6>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-success btn-lg w-100 rounded-pill mt-4">
+              <i class="bi bi-droplet-half"></i>
+
+              Irrigar Agora
+            </button>
+          </div>
+        </div>
+
+        <ul
+          class="nav nav-pills nav-fill mt-4 mb-3"
+          id="plantTab"
+          role="tablist"
+        >
+          <li class="nav-item">
+            <button
+              class="nav-link active"
+              data-bs-toggle="pill"
+              data-bs-target="#detalhes"
+            >
+              Detalhes
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="pill"
+              data-bs-target="#historico"
+            >
+              Histórico
+            </button>
+          </li>
+
+          <li class="nav-item">
+            <button
+              class="nav-link"
+              data-bs-toggle="pill"
+              data-bs-target="#sensores"
+            >
+              Sensores
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="detalhes">
+            <div class="card rounded-4 shadow-sm">
+              <div class="card-body">
+                <h5>Informações</h5>
+
+                <hr />
+
+                <p><strong>Espécie:</strong> Rosa híbrida</p>
+
+                <p><strong>Local:</strong> Jardim frontal</p>
+
+                <p><strong>Irrigação:</strong> Automática</p>
+
+                <p><strong>Cadastro:</strong> 15/05/2026</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="historico">
+            <div class="card rounded-4 shadow-sm">
+              <div class="card-body">
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item">
+                    Hoje • 08:15
+                    <br />
+                    Irrigação automática
+                  </li>
+
+                  <li class="list-group-item">
+                    Ontem • 18:00
+                    <br />
+                    Irrigação manual
+                  </li>
+
+                  <li class="list-group-item">
+                    Ontem • 08:00
+                    <br />
+                    Irrigação automática
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="sensores">
+            <div class="card rounded-4 shadow-sm">
+              <div class="card-body">
+                <div class="mb-3">
+                  <small>Umidade do solo</small>
+
+                  <div class="progress">
+                    <div
+                      class="progress-bar bg-primary"
+                      style="width: 42%"
+                    ></div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <small>Temperatura</small>
+
+                  <div class="progress">
+                    <div
+                      class="progress-bar bg-danger"
+                      style="width: 60%"
+                    ></div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <small>Reservatório</small>
+
+                  <div class="progress">
+                    <div
+                      class="progress-bar bg-success"
+                      style="width: 78%"
+                    ></div>
+                  </div>
+                </div>
+
+                <p class="mb-0">
+                  <i class="bi bi-wifi text-success"></i>
+
+                  Sensor conectado
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
