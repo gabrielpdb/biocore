@@ -22,6 +22,19 @@ body {
   padding: 24px 18px 90px;
 }
 
+header {
+  background-color: #0c6a3e;
+}
+
+.logo {
+  width: 100%;
+}
+
+.slogan {
+  margin-top: 8px;
+  color: white !important;
+}
+
 /* ---------- Hero ---------- */
 
 .hero {
